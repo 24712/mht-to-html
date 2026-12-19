@@ -1,65 +1,57 @@
-# MHT to HTML Converter
+# محوّل ملفات أرشيف الويب إلى صفحات ويب | MHT to HTML Converter
 
-أداة بسيطة وفعّالة لتحويل ملفات **MHT / MHTML** (أرشيفات الويب) إلى ملفات **HTML** قياسية قابلة للعرض في أي متصفح، مع الحفاظ على التنسيق والمحتوى المضمّن.
+أداة بسيطة وفعّالة لتحويل ملفات أرشيف الويب (`.mht` أو `.mhtml`) إلى صفحات ويب قياسية | A simple and effective tool to convert web archive files (`.mht` or `.mhtml`) into standard HTML pages.
 
-## 📌 نظرة عامة
+تعمل الأداة مباشرة داخل المتصفح دون الحاجة إلى خادم أو تثبيت برامج إضافية | The tool runs entirely in the browser — no server or extra installation required.
 
-تم إنشاء هذه الأداة لتحويل ملفات `.mht` أو `.mhtml` التي تُحفظ من المتصفحات (مثل أرشيفات الصفحات) إلى ملفات `.html` مستقلة. تعمل الأداة مباشرة في المتصفح (Client-side) دون الحاجة إلى خادم أو تثبيت برامج إضافية، مما يجعلها سهلة الاستخدام على أي نظام تشغيل.
+## نظرة عامة | Overview
 
-## ✨ الميزات
+تم إنشاء هذه الأداة لتحويل ملفات أرشيف الويب التي تُحفظ من المتصفحات إلى صفحات ويب مستقلة | This tool was created to convert web archive files saved from browsers into standalone HTML pages.
 
-- **تحويل مباشر**: تحويل ملفات MHT/MHTML إلى HTML بسرعة وسهولة.
-- **الحفاظ على المحتوى**: الاحتفاظ بالنصوص والصور والأنماط المضمّنة قدر الإمكان.
-- **خيارات متعددة**: دعم خيارات تحويل مختلفة لتخصيص الناتج.
-- **بدون تثبيت**: أداة ويب تعمل بالكامل في المتصفح، لا تحتاج إلى Node.js أو Python أو أي بيئة تشغيل.
-- **أمثلة جاهزة**: يحتوي المستودع على نماذج متعددة لملفات HTML ناتجة عن التحويل.
+تعمل الأداة بالكامل داخل المتصفح مما يجعلها سهلة الاستخدام على أي نظام تشغيل | It runs fully in the browser, making it easy to use on any operating system.
 
-## 🚀 طريقة الاستخدام
+## الميزات | Features
 
-### الطريقة الأولى: استخدام الأداة مباشرة
+- **تحويل مباشر**: تحويل ملفات الأرشيف إلى صفحات ويب بسرعة وسهولة | **Direct conversion**: Convert archive files to HTML pages quickly and easily.
+- **الحفاظ على المحتوى**: الاحتفاظ بالنصوص والصور والأنماط المضمّنة قدر الإمكان | **Content preservation**: Keep text, images, and embedded styles as much as possible.
+- **خيارات متعددة**: دعم خيارات تحويل مختلفة لتخصيص الناتج | **Multiple options**: Support for various conversion options to customize the output.
+- **بدون تثبيت**: أداة تعمل بالكامل داخل المتصفح، لا تحتاج إلى أي بيئة تشغيل | **No installation**: Runs fully in the browser, no runtime environment needed.
+- **أمثلة جاهزة**: يحتوي المستودع على نماذج متعددة لصفحات ويب ناتجة عن التحويل | **Ready-made examples**: The repository includes several sample HTML pages produced by the converter.
 
-1. قم بتحميل الملف الرئيسي للأداة من المستودع.
-2. افتح الملف في أي متصفح حديث (Chrome، Firefox، Edge، Safari).
-3. اختر ملف MHT/MHTML الذي تريد تحويله.
-4. اضغط على زر التحويل، ثم قم بتنزيل ملف HTML الناتج.
+## طريقة الاستخدام | How to Use
 
-### الطريقة الثانية: استخدام الأمثلة الجاهزة
+1. قم بتحميل الملف الرئيسي للأداة من المستودع | Download the main tool file from the repository.
+2. افتح الملف في أي متصفح حديث | Open the file in any modern browser.
+3. اختر ملف الأرشيف الذي تريد تحويله | Choose the archive file you want to convert.
+4. اضغط على زر التحويل، ثم قم بتنزيل الصفحة الناتجة | Click the convert button, then download the resulting page.
 
-يحتوي المستودع على عدة ملفات HTML مرقمة (`0_mht-to-html.html`، `1_mht-to-html.html`، ...، `18_mht-to-html.html`) وهي أمثلة على نتائج التحويل. يمكنك فتحها مباشرة في المتصفح لمعاينة الناتج.
+## محتويات المستودع | Repository Contents
 
-## 📂 محتويات المستودع
-
-| الملف | الوصف |
+| الملف / File | الوصف / Description |
 |-------|--------|
-| `8_mht-to-html.html` | **الملف الرئيسي للأداة** (محول MHT إلى HTML مع خيارات متعددة) |
-| `0_mht-to-html.html` إلى `18_mht-to-html.html` | أمثلة على ملفات HTML ناتجة عن التحويل |
-| `README.md` | هذا الملف |
+| `8_mht-to-html.html` | الملف الرئيسي للأداة / Main tool file (converter with multiple options) |
+| `0_mht-to-html.html` إلى `18_mht-to-html.html` | أمثلة على صفحات الويب الناتجة / Sample HTML pages produced by the converter |
+| `README.md` | هذا الملف / This file |
 
-> **ملاحظة**: قد تتغير أسماء الملفات أو تختلف حسب آخر تحديث للمستودع. يُرجى الرجوع إلى صفحة المستودع الرئيسية لمعرفة أحدث الملفات.
+## التقنيات المستخدمة | Technologies Used
 
-## 🛠️ التقنيات المستخدمة
+- لغة ترميز النص التشعبي وتنسيقات الأنماط ولغة البرمجة النصية لبناء الواجهة ومنطق التحويل | HTML, CSS, and JavaScript to build the interface and conversion logic.
+- واجهة الملفات في المتصفح لقراءة ملفات الأرشيف محليًا | File API to read archive files locally in the browser.
+- تحليل أنواع المحتوى لفكّ محتوى الأرشيف واستخراج الأجزاء المختلفة | MIME parsing to decode archive content and extract its parts.
 
-- **HTML5 / CSS3 / JavaScript**: لبناء واجهة الأداة ومنطق التحويل.
-- **File API**: لقراءة ملفات MHT/MHTML محليًا في المتصفح.
-- **MIME Parsing**: لفك تشفير محتوى MHT واستخراج الأجزاء المختلفة (HTML، الصور، الأنماط).
+## المساهمة | Contributing
 
-## 🤝 المساهمة
+نرحب بالمساهمات! إذا وجدت خطأً أو لديك فكرة لتحسين الأداة | Contributions are welcome! If you found a bug or have an idea to improve the tool:
 
-نرحب بالمساهمات! إذا وجدت خطأً أو لديك فكرة لتحسين الأداة:
+1. افتح تذكرة جديدة لوصف المشكلة أو الاقتراح | Open a new issue describing the problem or suggestion.
+2. أو انسخ المستودع ثم أرسل تعديلاتك المقترحة | Or fork the repository and submit your proposed changes.
 
-1. افتح **Issue** جديدًا لوصف المشكلة أو الاقتراح.
-2. أو قم بعمل **Fork** للمستودع، ثم أرسل **Pull Request** بالتعديلات المقترحة.
+## الترخيص | License
 
-## 📄 الترخيص
+هذا المشروع مفتوح المصدر ومتاح للاستخدام الشخصي والتعليمي | This project is open source and available for personal and educational use.
 
-هذا المشروع مفتوح المصدر ومتاح للاستخدام الشخصي والتعليمي. يُرجى مراجعة ملف الترخيص (إن وُجد) في المستودع لمزيد من التفاصيل.
-
-## 🙏 شكر وتقدير
-
-تم تطوير هذه الأداة بشكل تعاوني. شكرًا لكل من ساهم في تحسينها واختبارها.
+يُرجى مراجعة ملف الترخيص (إن وُجد) في المستودع لمزيد من التفاصيل | Please check the LICENSE file (if present) in the repository for more details.
 
 ---
 
-**رابط المستودع**: [https://github.com/24712/mht-to-html](https://github.com/24712/mht-to-html)
-
-إذا كان لديك أي استفسار أو تحتاج إلى مساعدة في استخدام الأداة، لا تتردد في فتح Issue في المستودع.
+**رابط المستودع | Repository link**: https://github.com/24712/mht-to-html
