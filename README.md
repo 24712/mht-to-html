@@ -20,7 +20,7 @@
 
 ## طريقة الاستخدام | How to Use
 
-1. قم بتحميل الملف الرئيسي للأداة من المستودع | Download the main tool file from the repository.
+1. افتح `index.html`، أو استخدم النسخة الجاهزة على [24712.github.io/mht-to-html](https://24712.github.io/mht-to-html/) | Open `index.html`, or use the live page at 24712.github.io/mht-to-html
 2. افتح الملف في أي متصفح حديث | Open the file in any modern browser.
 3. اختر ملف الأرشيف الذي تريد تحويله | Choose the archive file you want to convert.
 4. اضغط على زر التحويل، ثم قم بتنزيل الصفحة الناتجة | Click the convert button, then download the resulting page.
@@ -29,8 +29,9 @@
 
 | الملف / File | الوصف / Description |
 |-------|--------|
-| `8_mht-to-html.html` | الملف الرئيسي للأداة / Main tool file (converter with multiple options) |
-| `0_mht-to-html.html` إلى `18_mht-to-html.html` | أمثلة على صفحات الويب الناتجة / Sample HTML pages produced by the converter |
+| `index.html` | النسخة الشغالة على الإنترنت: آخر إصدار من الأداة (نسخة `18_mht-to-html.html`) — [جرّبها أونلاين](https://24712.github.io/mht-to-html/) / Live version: the newest build |
+| `8_mht-to-html.html` | نسخة من الأداة بخيارات متعددة / Tool build with multiple options |
+| `0_mht-to-html.html` إلى `18_mht-to-html.html` | إصدارات الأداة المتتابعة، وآخرها `18_mht-to-html.html` / The tool's successive builds, the newest being `18_mht-to-html.html` |
 | `README.md` | هذا الملف / This file |
 
 ## التقنيات المستخدمة | Technologies Used
