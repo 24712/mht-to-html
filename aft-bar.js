@@ -90,7 +90,8 @@
     + 'html[data-theme-pref="dark"] .aft-theme .i-auto{display:none}'
     + 'html[data-theme-pref="light"] .aft-theme .i-sun{display:block}'
     + 'html[data-theme-pref="dark"] .aft-theme .i-moon{display:block}'
-    + '@media(max-width:680px){.aft-bar{min-height:66px;padding:8px 12px;gap:10px}.aft-brand small{display:none}'
+    + '@media print{.aft-bar{display:none}}'
++ '@media(max-width:680px){.aft-bar{min-height:66px;padding:8px 12px;gap:10px}.aft-brand small{display:none}'
     + '.aft-links{gap:12px;font-size:.72rem;order:3;flex:1 1 100%}.aft-lang select{max-width:104px}}';
 
   var ICON_GLOBE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.4 4 5.6 4 9s-1.4 6.6-4 9c-2.6-2.4-4-5.6-4-9s1.4-6.6 4-9Z"/></svg>';
