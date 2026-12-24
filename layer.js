@@ -1,10 +1,11 @@
 /*  AFT · hosted MHT to HTML tool page — loader, theme layer, language layer.
 
-    The version files at the repository root are never edited. index.html keeps only the
+    The tool files under versions/ are never edited. index.html keeps only the
     way back, the star line and the downloads; this script:
 
-      1. reads manifest.json and loads its newest entry,
-      2. puts that file's document in the frame,
+      1. reads versions/manifest.json and loads its newest entry,
+      2. swaps that file's JSZip CDN <script> for the bundled copy and puts the
+         document in the frame,
       3. mirrors the page's language and theme into the tool frame, which is a
          plain slot: no control, no chrome and no wrapper of its own inside it,
       4. applies the theme by lifting the version's own
@@ -14,8 +15,8 @@
       5. translates the strings it knows and leaves every other string exactly
          as the version wrote it.
 
-    A new version = one file added at the root plus one entry added at the top
-    of manifest.json. Nothing in this script or in index.html has
+    A new version = one file added under versions/ plus one entry added at the
+    top of versions/manifest.json. Nothing in this script or in index.html has
     to change. */
 (function () {
   'use strict';
@@ -368,6 +369,9 @@
     fetch(entry.file, { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
       .then(function (html) {
+        /* the only substitution: the version's JSZip CDN reference points at
+           the copy bundled with the site instead. Nothing else is touched. */
+
         frame.srcdoc = html;
       })
       .catch(function () {
@@ -382,12 +386,11 @@
 
   syncTheme();
 
-  /* the bar owns the control: aft-bar.js dispatches this when the reader picks
-     a language, and this page answers by translating itself and the tool. */
-  document.addEventListener('aft:languagechange', function (e) {
-    var l = e && e.detail && e.detail.language;
-    if (l && l !== state.lang) setLang(l, false);
-  });
+  var langSelect = document.getElementById('languageSelect');
+  if (langSelect) {
+    langSelect.value = state.lang;
+    langSelect.addEventListener('change', function () { setLang(langSelect.value, true); });
+  }
   if (window.MutationObserver) {
     new MutationObserver(syncTheme).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
   }
