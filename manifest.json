@@ -1,5 +1,10 @@
 [
   {
+    "version": 19,
+    "file": "19_mht-to-html.html",
+    "tag": "Self-hosted JSZip"
+  },
+  {
     "version": 18,
     "file": "18_mht-to-html.html",
     "tag": "Ultra Fix"
